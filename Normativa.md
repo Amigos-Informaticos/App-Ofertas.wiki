@@ -1,0 +1,1 @@
+Cada colaboración en este repositorio, deberá seguir las siguientes normas para poder ser incluido en el proyecto:
