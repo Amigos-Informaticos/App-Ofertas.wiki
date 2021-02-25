@@ -7,6 +7,6 @@ Facilitar la búsqueda de ofertas publicadas en todas las plataformas E-Commerce
 Actualmente, existen muchas plataformas de E-Commerce en cuyo catálogo de producto podrían contener el mismo que otra plataforma ofrece. El interés de uno como consumidor es conocer las ofertas que existen en cada página y que puedan llamarnos la atención, sin embargo, el revisar una por una cada página de E-Commerce, representa un esfuerzo que con la aplicación podríamos eliminar. Obteniendo de forma directa las ofertas, sin importar de qué página venga y de parte de los mismos clientes
 
 ## Necesidades a resolver:
-C* omprar productos con buen precio.
+* Comprar productos con buen precio.
 * Comparar ofertas de productos entre las plataformas E-Commerce.
 * Reducir el tiempo de búsqueda de productos
