@@ -1,6 +1,6 @@
 # **Sistema para la Publicación de Ofertas de E-Commerce**
 
-Autores:
+## Autores:
 * Arenas Ramírez Efraín Razziel
 * Rendón Martínez Luis Gerardo
 
