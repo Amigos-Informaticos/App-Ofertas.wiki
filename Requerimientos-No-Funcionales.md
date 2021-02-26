@@ -1,2 +1,2 @@
-RNF-01. Usabilidad: El SPOE deberá tener interfaces de usuario amigables, fáciles de interpretar y usar.
-RNF-02. Accesibilidad: El SPOE deberá estar disponible las 24 horas del día, ya que muchas veces las ofertas son publicadas de madrugada.
+1. RNF-01. Usabilidad: El SPOE deberá tener interfaces de usuario amigables, fáciles de interpretar y usar.
+2. RNF-02. Accesibilidad: El SPOE deberá estar disponible las 24 horas del día, ya que muchas veces las ofertas son publicadas de madrugada.
