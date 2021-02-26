@@ -1,1 +1,2 @@
-![](file:///D:/Descargas/Flujo%20de%20liberaci%C3%B3n%20de%20c%C3%B3digo.pdf)
+Para realizar contribuciones a nuestro proyecto, se deberán primero cumplir los siguientes pasos:
+Se creará una rama personal por cada integrante, donde se trabajará
