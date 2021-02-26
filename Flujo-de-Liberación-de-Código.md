@@ -4,3 +4,4 @@ Para realizar contribuciones a nuestro proyecto, se deberán primero cumplir los
 1. Antes de realizar cualquier Pull Request, se deberán llevar a cabo pruebas unitarias de las funcionalidades implementadas
 1. Al solicitar un Pull Request, el código se someterá a análisis de código automatizado por parte de los bots de GitHub
 1. Pasado el análisis estático, se requerirá de la revisión y aprobación de otro miembro del equipo para realizar el merge
+![](file:///D:/Descargas/Flujo%20de%20liberaci%C3%B3n%20de%20c%C3%B3digo.jpg)
