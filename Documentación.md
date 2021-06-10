@@ -1,4 +1,4 @@
-* DST-01:
+* Requerimientos Funcionales y no funcionales:
 https://docs.google.com/document/d/1osaUxlRxIfWu5VX8RsQO1h9b1rfBdyoK/edit
 * DST_02: 
 https://docs.google.com/document/d/1YEyGbSoFPp9Gg1txUIMsA4-LbFtho6dz/edit
