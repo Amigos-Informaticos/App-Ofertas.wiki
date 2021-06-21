@@ -21,7 +21,3 @@
 * RF18 Ofercompas deberá permitir al moderador expulsar a algún Miembro por mal comportamiento
 * RF19 Ofercompas deberá poder generar un reporte de las denuncias acumuladas según el Miembro
 
-Miembro Ofercompas:
-
-Moderador:
-El moderador es un tipo de usuario derivado del miembro ofercompas por lo que podrá tendrá acceso a todas sus funcionalidades y a las siguientes:
